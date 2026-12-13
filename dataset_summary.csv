@@ -1,0 +1,4 @@
+split,images,instances,median_size_px,pct_below_16px,pct_below_32px
+test,1610,75102,21.9,36.4,67.7
+train,6471,343205,26.1,26.0,60.5
+val,548,38759,22.8,30.8,68.6

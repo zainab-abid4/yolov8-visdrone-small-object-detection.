@@ -1,0 +1,8 @@
+,Baseline (COCO-pretrained),Fine-tuned (VisDrone),Change
+Precision,0.2252,0.4612,0.2361
+Recall,0.07,0.3204,0.2504
+mAP@0.5,0.0568,0.3019,0.2451
+mAP@0.5:0.95,0.0313,0.1749,0.1435
+Inference time (ms),7.6654,8.5453,0.8799
+Total time incl. pre/post (ms),11.1448,12.8015,1.6568
+FPS,89.728,78.1156,-11.6125

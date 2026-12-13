@@ -1,0 +1,6 @@
+,Baseline,Fine-tuned
+"Precision @conf0.25, IoU0.5",0.735,0.703
+"Recall @conf0.25, IoU0.5",0.07,0.408
+False positives / image,1.158,7.946
+Detections / image,4.369,26.711
+Ground-truth objects / image,45.946,45.946

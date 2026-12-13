@@ -1,0 +1,5 @@
+,GT objects,Baseline recall,Fine-tuned recall
+tiny (<16 px),27202,0.001,0.093
+small (16-32 px),23098,0.028,0.443
+medium (32-96 px),21307,0.173,0.728
+large (>=96 px),2366,0.344,0.823
